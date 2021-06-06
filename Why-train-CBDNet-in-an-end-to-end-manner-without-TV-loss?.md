@@ -1,0 +1,7 @@
+In the original paper, the noise estimation sub-net of CBDNet is supervised by the Gaussian deviation map.
+
+However, the compression artifacts in our tasks are not as regular/simple as Gaussian noises. For example, the compression artifacts are mingled with the image content. Thus, it is not suitable to learn a QP/QF map with constant QP/QF value.
+
+An alternative option is to supervise the sub-net by error maps (raw - cmp). However, the whole CBDNet is also designed to learn the error/residual between compressed and raw images. Therefore, the error estimation is indeed a deep supervision that may interfere the feature abstraction process. Thus, it is meaningless and even harmful to do so.
+
+The most important reason is that: the learned noise estimation map may not be that helpful to an end-to-end learning framework. One similar example is the flow estimation in video processing network. As shown in [TOFlow](http://toflow.csail.mit.edu/), the end-to-end optimized flow map is not equal to the real motion map. The end-to-end learned feature map can help tackle the occlusion and other problems. Thus, we train the CBDNet in an end-to-end manner (i.e., remove the TV loss between the estimated map and a constant map).

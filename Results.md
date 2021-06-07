@@ -1,3 +1,20 @@
+# Updating Version
+
+Env:
+
+- Ubuntu 20.04.
+- Tesla V100-SXM2-32GB @ 1 card.
+- Intel (R) Xeon (R) Platinum 8163 CPUs @ 2.50 GHz.
+
+- ESRGAN
+  - div2k
+    - qf10
+      - ave. fps: 0.7
+      - psnr: 27.10 -> 27.41 dB
+      - lpips: 0.3234 -> 0.1745
+
+# Version One (down-sampled images)
+
 ## 0. Note 
 
 - The unit of PSNR is dB.

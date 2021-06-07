@@ -95,3 +95,5 @@ In network `forward` function, `idx_out` indicates the index of exit.
 - `-1`: output all images from all exits. Used for training.
 - `-2`: judge by IQA Module.
 - `0, 1, 2, 3, 4`: assign exit.
+
+For validation in training, we assign exit according to the QP/QF.

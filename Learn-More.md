@@ -1,4 +1,4 @@
-## YML
+## 1. YML
 
 All `# !!!` terms are important.
 
@@ -24,7 +24,11 @@ All `# !!!` terms are important.
 
 - If you want to make some notes, edit `note` in YML.
 
-## Command
+## 2. Command
 
 - If you want to delete all archived folders, `-del True`.
 - If you want to make some notes, `-note blabla`.
+
+## 3. Utility
+
+Check [here](https://github.com/RyanXingQL/PythonUtils/wiki/Learn-More) for details.

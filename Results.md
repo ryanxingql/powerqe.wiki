@@ -1,63 +1,35 @@
 Please refer to [this repository](https://github.com/RyanXingQL/Image-Quality-Assessment-Toolbox) for details of image quality assessment.
 
-Environment:
+## Environment
 
 - Ubuntu 20.04.
 - Tesla V100-SXM2-32GB @ 1 card.
 - Intel (R) Xeon (R) Platinum 8163 CPUs @ 2.50 GHz.
 
-Data-set: DIV2K, 0801-0900.png
+## Data-set
 
-Notation:
+DIV2K, 0801-0900.png
+
+## Notation
 
 - NIQE: NIQE @ PIRM 18'
 - NIQE-M: NIQE @ MATLAB built-in
 
-## 0. Baseline
-
-### Raw
-
-|metric|NIQE-M|PI|NIQE|MA|
-|-:|:-:|:-:|:-:|:-:|
-|value|2.828|
-
-### JPEG
+## Quality
 
 |metric|PSNR|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|raw|||||2.828|
 |QF=10|27.095|0.844|0.323|39.876|5.696|
+|QF=10 @ ARCNN|28.335|0.870|0.288|35.714|3.940|
+|QF=10 @ ESRGAN|27.410|0.849|0.174|29.264|2.830|
 
-|QF|10|20|30|40|50|
-|-:|:-:|:-:|:-:|:-:|:-:|
-|PSNR|27.095|
+## Efficiency
 
-### HEVC
-
-pass
-
-## 1. Image QE @ Non-blind
-
-### QF=10
-
-|method|params|FPS|PSNR|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
-|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|ARCNN|20,099|32.2|28.335|0.870|0.288|35.714|3.940|
-
-### QP=42
-
-pass
-
-## 2. Image QE @ Perceptual @ Non-blind
-
-### QF=10
-
-|method|params|FPS|PSNR|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
-|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|ESRGAN|1,451,011(gen)+987,617(dis)|0.7|27.410|0.849|0.174||2.830|
-
-### QP=42
-
-pass
+|method|params|FPS|
+|-:|:-:|:-:|
+|ARCNN|20,099|32.2|
+|ESRGAN|1,451,011 @ gen, 987,617 @ dis|0.7|
 
 # Version One (down-sampled images)
 

@@ -4,7 +4,7 @@ All `# !!!` terms are important.
 
 ### Data-set
 
-- If you want to test all images, set `max_num=-1` and `start=0`.
+If you want to test all images, set `max_num=-1` and `start=0`.
 
 ### Multi-processing
 
@@ -18,11 +18,11 @@ All `# !!!` terms are important.
 
 ### Test
 
-- If you want to obtain enhanced images without evaluation, you can simply set `crit` in YML as `~` (None).
+If you want to obtain enhanced images without evaluation, you can simply set `crit` in YML as `~` (None).
 
 ### Others
 
-- If you want to make some notes, edit `note` in YML.
+If you want to make some notes, edit `note` in YML.
 
 ## 2. Command
 

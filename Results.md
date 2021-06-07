@@ -7,6 +7,9 @@ Env:
 - Intel (R) Xeon (R) Platinum 8163 CPUs @ 2.50 GHz.
 
 - ESRGAN
+  - params
+    - gen: 1,451,011
+    - dis: 987,617
   - div2k
     - qf10
       - ave. fps: 0.7

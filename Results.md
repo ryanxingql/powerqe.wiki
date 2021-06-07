@@ -17,15 +17,21 @@ Notation:
 
 ## 0. Baseline
 
+### Raw
+
+|metric|NIQE-M|PI|NIQE|MA|
+|-:|:-:|:-:|:-:|:-:|
+|value|2.828|
+
 ### JPEG
+
+|metric|PSNR|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
+|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|QF=10|27.095|0.844|0.323|39.876|5.696|
 
 |QF|10|20|30|40|50|
 |-:|:-:|:-:|:-:|:-:|:-:|
 |PSNR|27.095|
-
-|metric|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
-|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|QF=10|0.844|0.3234|
 
 ### HEVC
 
@@ -33,9 +39,15 @@ pass
 
 ## 1. Image QE @ Non-blind
 
-|method|params|FPS|QF=10|QP=42|
-|-:|:-:|:-:|:-:|:-:|
-|ARCNN|20,099|32.2|28.335|
+### QF=10
+
+|method|params|FPS|PSNR|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
+|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|ARCNN|20,099|32.2|28.335|0.870|0.288|35.714|3.940|
+
+### QP=42
+
+pass
 
 ## 2. Image QE @ perceptual @ Non-blind
 
@@ -46,6 +58,8 @@ pass
 |ESRGAN|1,451,011(gen)+987,617(dis)|0.7|27.41||0.1745|
 
 ### QP=42
+
+pass
 
 # Version One (down-sampled images)
 

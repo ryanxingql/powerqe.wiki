@@ -1,8 +1,6 @@
-# Updating Version
-
 Please refer to [this repository](https://github.com/RyanXingQL/Image-Quality-Assessment-Toolbox) for details of image quality assessment.
 
-Enviroment:
+Environment:
 
 - Ubuntu 20.04.
 - Tesla V100-SXM2-32GB @ 1 card.
@@ -49,7 +47,7 @@ pass
 
 pass
 
-## 2. Image QE @ perceptual @ Non-blind
+## 2. Image QE @ Perceptual @ Non-blind
 
 ### QF=10
 

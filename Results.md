@@ -6,6 +6,13 @@ Env:
 - Tesla V100-SXM2-32GB @ 1 card.
 - Intel (R) Xeon (R) Platinum 8163 CPUs @ 2.50 GHz.
 
+- ARCNN
+  - params: 20,099
+  - div2k
+    - qf10
+      - ave. fps: 32.2
+      - psnr: 27.10 -> 28.34 dB
+
 - ESRGAN
   - params
     - gen: 1,451,011

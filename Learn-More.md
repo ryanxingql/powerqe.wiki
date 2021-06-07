@@ -88,7 +88,15 @@ If you want to make some notes, edit `note` in YML.
 
 ## 3. Approach
 
-### 3.1. RBQE
+### 3.1. DnCNN
+
+DnCNN is a modified version, which turns off the batch normalization (BN). Check [here](https://github.com/RyanXingQL/PowerQE/wiki/Why-turn-off-BN-in-DnCNN%3F) for details.
+
+### 3.2. CBDNet
+
+CBDNet is a modified version, which is trained in an end-to-end manner without total variation (TV) loss on the noise estimation map. Check [here](https://github.com/RyanXingQL/PowerQE/wiki/Why-train-CBDNet-in-an-end-to-end-manner-without-TV-loss%3F) for details.
+
+### 3.3. RBQE
 
 In network `forward` function, `idx_out` indicates the index of exit.
 

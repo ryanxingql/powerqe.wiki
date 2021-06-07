@@ -61,12 +61,12 @@ Note that in default, all optimizers possesses all parameters. If you want each 
 
 If you want to use one GPU to act as N GPUs, just edit the `real_bs_pg` to be N * `bs_pg`.
 
-#### Train
+#### Resume training
 
 - If you want to resume training, edit `load_state/if_load` in YML to be `True`.
 - If you want to enlarge the iteration number and continue training (maybe the model is not converged according to Tensorboard), just simply edit the new `niter` and resume training.
 
-#### Test
+#### Test without evaluation
 
 If you want to obtain enhanced images without evaluation, you can simply set `crit` in YML as `~` (None).
 
@@ -78,3 +78,13 @@ If you want to make some notes, edit `note` in YML.
 
 - If you want to delete all archived folders, `-del True`.
 - If you want to make some notes, `-note blabla`.
+
+## 3. Approach
+
+### 3.1. RBQE
+
+In network `forward` function, `idx_out` indicates the index of exit.
+
+- `-1`: output all images from all exits. Used for training.
+- `-2`: judge by IQA Module.
+- `0, 1, 2, 3, 4`: assign exit.

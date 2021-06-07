@@ -10,7 +10,9 @@ All `# !!!` terms are important.
 
 ### 1.1. Data-set
 
-If you want to test all images, set `max_num=-1` and `start=0`.
+#### Test all images at source directory
+
+Set `max_num=-1` and `start=0`.
 
 ### 1.2. Algorithm
 
@@ -76,8 +78,13 @@ If you want to make some notes, edit `note` in YML.
 
 ## 2. Command
 
-- If you want to delete all archived folders, `-del True`.
-- If you want to make some notes, `-note blabla`.
+### Delete all archived folders
+
+`-del True`
+
+### Make note at command
+
+`-note blabla`
 
 ## 3. Approach
 

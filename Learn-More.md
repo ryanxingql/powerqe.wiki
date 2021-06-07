@@ -1,3 +1,9 @@
+## 0. Notation
+
+- src: source, e.g., raw images.
+- dst: distorted, e.g., compressed images.
+- tar: target, e.g., enhanced compressed images.
+
 ## 1. YML
 
 All `# !!!` terms are important.

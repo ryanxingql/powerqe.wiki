@@ -4,17 +4,21 @@
 - dst: distorted, e.g., compressed images.
 - tar: target, e.g., enhanced compressed images.
 
-## 1. YML
+## 1. Data-set
+
+DIV2K data-set. For some approaches, 32 GB memory is needed for test. You may choose to down-sample this data-set if you are limited in GPU memory.
+
+## 2. YML
 
 All `# !!!` terms are important.
 
-### 1.1. Data-set
+### 2.1. Data-set
 
 #### Test all images at source directory
 
 Set `max_num=-1` and `start=0`.
 
-### 1.2. Algorithm
+### 2.2. Algorithm
 
 #### Multi-stage training
 
@@ -76,7 +80,7 @@ If you want to obtain enhanced images without evaluation, you can simply set `cr
 
 If you want to make some notes, edit `note` in YML.
 
-## 2. Command
+## 3. Command
 
 ### Delete all archived folders
 
@@ -86,17 +90,19 @@ If you want to make some notes, edit `note` in YML.
 
 `-note blabla`
 
-## 3. Approach
+## 4. Approach
 
-### 3.1. DnCNN
+### 4.1. DnCNN
 
 DnCNN is a modified version, which turns off the batch normalization (BN). Check [here](https://github.com/RyanXingQL/PowerQE/wiki/Why-turn-off-BN-in-DnCNN%3F) for details.
 
-### 3.2. CBDNet
+### 4.2. CBDNet
 
 CBDNet is a modified version, which is trained in an end-to-end manner without total variation (TV) loss on the noise estimation map. Check [here](https://github.com/RyanXingQL/PowerQE/wiki/Why-train-CBDNet-in-an-end-to-end-manner-without-TV-loss%3F) for details.
 
-### 3.3. RBQE
+### 4.3. RBQE
+
+#### Exit mode
 
 In network `forward` function, `idx_out` indicates the index of exit.
 
@@ -105,3 +111,8 @@ In network `forward` function, `idx_out` indicates the index of exit.
 - `0, 1, 2, 3, 4`: assign exit.
 
 For validation in training, we assign exit according to the QP/QF.
+
+#### OOM
+
+If you load a ckp to resume training, you may set `if_test_baseline` to be `False`. Otherwise, you may see OOM.
+

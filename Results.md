@@ -31,20 +31,7 @@ DIV2K, 0801-0900.png
 |ARCNN|20,099|32.2|
 |ESRGAN|1,451,011 @ gen, 987,617 @ dis|0.7|
 
-# Version One (down-sampled images)
-
-## Blind image quality enhancement
-
-**CBDNet***
-
-|params|FPS|R11|R12|R13|R14|R15|R21|R22|R23|R24|R25|
-|-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|1,860,806|120.9|27.70|29.90|31.09|31.92|32.58|40.22|37.69|34.77|31.89|29.21|
-
-- R11-15: PSNR (dB) of enhanced JPEG QF=10/20/30/40/50 images.
-- R21-25: PSNR (dB) of enhanced HEVC QP=22/27/32/37/42 images.
-
-**RBQE**
+# RBQE Version One (down-sampled images)
 
 Take a 5-level RBQE network as an example.
 
@@ -61,10 +48,6 @@ Take a 5-level RBQE network as an example.
 - PSNR-non-blind: images with QF=50/40/30/20/10 or QP=22/27/32/37/42 exit at exit 1/2/3/4/5 without IQA module.
 - FPS*: In the official repo, the MATLAB-based IQAM is fed with Y channel input. Here for simplicity, we re-implement IQAM with Python and feed it with R channel input. Hyper-parameters such as exit thresholds have been tuned over the new input dataset. Since the re-implemented Python-based IQAM is much, much slower than the official MATLAB-based one, we record the FPS without IQAM as FPS*.
 
-<details>
-<summary><b>Trade-off</b></summary>
-<p>
-
 Fig: ave. delta PSNR of all JPEG-compressed images vs. exit threshold.
 
 ![dpsnr-vs-threshold-jpeg](https://user-images.githubusercontent.com/34084019/116222277-09162c80-a781-11eb-832e-1b4c5aa52b33.png)
@@ -72,6 +55,3 @@ Fig: ave. delta PSNR of all JPEG-compressed images vs. exit threshold.
 Fig: ave. delta PSNR of all HEVC-compressed images vs. exit threshold.
 
 ![dpsnr-vs-threshold-hevc](https://user-images.githubusercontent.com/34084019/116222260-03b8e200-a781-11eb-8b42-c2aeaacf81a1.png)
-
-</p>
-</details>

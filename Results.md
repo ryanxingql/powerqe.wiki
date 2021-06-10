@@ -15,7 +15,7 @@ DIV2K, 0801-0900.png
 - NIQE: NIQE @ PIRM 18'
 - NIQE-M: NIQE @ MATLAB built-in
 
-## Quality
+## Efficacy
 
 |metric|PSNR|SSIM|LPIPS|FID|NIQE-M|PI|NIQE|MA|
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|

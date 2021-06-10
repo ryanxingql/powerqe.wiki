@@ -51,7 +51,7 @@ DIV2K, 0801-0900.png
 |DCAD|
 |DnCNN|
 |ESRGAN|1,451,011 @ gen, 987,617 @ dis|0.7|
-|MW-GAN|59,808,707 @ gen, 4,098,051 @ dis|
+|MW-GAN|59,808,707 @ gen, 4,098,051 @ dis|1.5|
 |CBDNet|
 |RBQE @ QF=10|
 |RBQE @ QF=20|

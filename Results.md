@@ -1,5 +1,10 @@
 Please refer to [this repository](https://github.com/RyanXingQL/Image-Quality-Assessment-Toolbox) for details of image quality assessment.
 
+## Notation
+
+- NIQE: NIQE @ PIRM 18'
+- NIQE-M: NIQE @ MATLAB built-in
+
 ## Environment
 
 - Ubuntu 20.04.
@@ -10,10 +15,11 @@ Please refer to [this repository](https://github.com/RyanXingQL/Image-Quality-As
 
 DIV2K, 0801-0900.png
 
-## Notation
+## Method
 
-- NIQE: NIQE @ PIRM 18'
-- NIQE-M: NIQE @ MATLAB built-in
+- Non-blind @ fidelity: AR-CNN, DCAD, DnCNN
+- Non-blind @ realness: ESRGAN, [MW-GAN](https://github.com/RyanXingQL/MW-GAN)
+- Blind @ fidelity: CBDNet, RBQE
 
 ## Efficacy
 
@@ -21,15 +27,37 @@ DIV2K, 0801-0900.png
 |-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |raw|N/A|N/A|N/A|N/A|2.828|3.174|3.106|6.647|
 |QF=10|27.095|0.844|0.323|39.876|5.696|5.333|6.334|5.656|
-|QF=10 @ ARCNN|28.335|0.870|0.288|35.714|3.940|4.720|4.788|5.353|
+|QF=10 @ AR-CNN|28.335|0.870|0.288|35.714|3.940|4.720|4.788|5.353|
+|QF=10 @ DCAD|
+|QF=10 @ DnCNN|
 |QF=10 @ ESRGAN|27.410|0.849|0.174|29.264|2.830|
+|QF=10 @ MW-GAN|
+|QF=10 @ CBDNet|
+|QF=10 @ RBQE|
+|QF=20 @ CBDNet|
+|QF=20 @ RBQE|
+|QF=30 @ CBDNet|
+|QF=30 @ RBQE|
+|QF=40 @ CBDNet|
+|QF=40 @ RBQE|
+|QF=50 @ CBDNet|
+|QF=50 @ RBQE|
 
 ## Efficiency
 
 |method|params|FPS|
 |-:|:-:|:-:|
-|ARCNN|20,099|32.2|
+|AR-CNN|20,099|32.2|
+|DCAD|
+|DnCNN|
 |ESRGAN|1,451,011 @ gen, 987,617 @ dis|0.7|
+|MW-GAN|
+|CBDNet|
+|RBQE @ QF=10|
+|RBQE @ QF=20|
+|RBQE @ QF=30|
+|RBQE @ QF=40|
+|RBQE @ QF=50|
 
 # RBQE Version One (down-sampled images)
 

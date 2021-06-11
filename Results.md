@@ -18,7 +18,7 @@ DIV2K, 0801-0900.png
 ## Method
 
 - Non-blind @ fidelity: AR-CNN, DCAD, DnCNN
-- Non-blind @ realness: ESRGAN, [MW-GAN](https://github.com/RyanXingQL/MW-GAN)
+- Non-blind @ realness: ESRGAN, [MW-GAN](https://github.com/IceClear/MW-GAN)
 - Blind @ fidelity: CBDNet, RBQE
 
 ## Efficacy

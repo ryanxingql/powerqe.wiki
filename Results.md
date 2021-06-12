@@ -57,11 +57,15 @@ DIV2K, 0801-0900.png
 |ESRGAN|1,451,011 @ gen, 987,617 @ dis|0.7|
 |MW-GAN|59,808,707 @ gen, 4,098,051 @ dis|1.5|
 |CBDNet|1,860,806|1.0|
-|RBQE @ QF=10|
-|RBQE @ QF=20|
-|RBQE @ QF=30|
-|RBQE @ QF=40|
-|RBQE @ QF=50|
+|RBQE @ QF=10|(Dynamic)||
+|RBQE @ QF=20|(Dynamic)||
+|RBQE @ QF=30|(Dynamic)||
+|RBQE @ QF=40|(Dynamic)||
+|RBQE @ QF=50|(Dynamic)||
+
+|RBQE exit|0|1|2|3|4|
+|-:|:-:|:-:|:-:|:-:|:-:|
+|params|298,898|743,594|1,409,672|2,333,996|3,553,430|
 
 # RBQE Version One (down-sampled images)
 
@@ -72,10 +76,6 @@ Take a 5-level RBQE network as an example.
 |PSNR|27.78|30.00|31.24|32.07|32.74|40.15|37.69|34.77|31.90|29.24|
 |PSNR-non-blind|27.89|30.05|31.23|31.96|32.43|40.04|37.68|34.84|32.01|29.35|
 |FPS*|28.3|28.6|28.3|30.0|24.3|50.02|23.8|27.6|23.6|24.2|
-
-|exit|4|3|2|1|0|
-|-:|:-:|:-:|:-:|:-:|:-:|
-|params|3,553,430|2,333,996|1,409,672|743,594|298,898|
 
 - PSNR-non-blind: images with QF=50/40/30/20/10 or QP=22/27/32/37/42 exit at exit 1/2/3/4/5 without IQA module.
 - FPS*: In the official repo, the MATLAB-based IQAM is fed with Y channel input. Here for simplicity, we re-implement IQAM with Python and feed it with R channel input. Hyper-parameters such as exit thresholds have been tuned over the new input dataset. Since the re-implemented Python-based IQAM is much, much slower than the official MATLAB-based one, we record the FPS without IQAM as FPS*.

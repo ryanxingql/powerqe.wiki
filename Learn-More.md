@@ -116,3 +116,6 @@ For validation in training, we assign exit according to the QP/QF.
 
 If you load a ckp to resume training, you may set `if_test_baseline` to be `False`. Otherwise, you may see OOM.
 
+#### IQAM
+
+In the official repo, the MATLAB-based IQAM is fed with Y channel input. Here for simplicity, we re-implement IQAM with Python and feed it with R channel input. Hyper-parameters such as exit thresholds have been tuned over the current test set. Since the re-implemented Python-based IQAM is much, much slower than the official MATLAB-based one, we record the FPS without IQAM in this repo.

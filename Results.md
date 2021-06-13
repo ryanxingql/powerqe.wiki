@@ -57,7 +57,7 @@ DIV2K, 0801-0900.png
 |ESRGAN|1,451,011 @ gen, 987,617 @ dis|0.7|
 |MW-GAN|59,808,707 @ gen, 4,098,051 @ dis|1.5|
 |CBDNet|1,860,806|1.0|
-|RBQE @ QF=10|(Dynamic)||
+|RBQE @ QF=10|(Dynamic)|9.2|
 |RBQE @ QF=20|(Dynamic)||
 |RBQE @ QF=30|(Dynamic)||
 |RBQE @ QF=40|(Dynamic)||

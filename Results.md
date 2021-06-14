@@ -60,7 +60,7 @@ DIV2K, 0801-0900.png
 |RBQE @ QF=10|(Dynamic)|9.2|
 |RBQE @ QF=20|(Dynamic)|9.3|
 |RBQE @ QF=30|(Dynamic)|10.0|
-|RBQE @ QF=40|(Dynamic)||
+|RBQE @ QF=40|(Dynamic)|8.8|
 |RBQE @ QF=50|(Dynamic)||
 
 |RBQE exit|0|1|2|3|4|

@@ -59,7 +59,7 @@ DIV2K, 0801-0900.png
 |CBDNet|1,860,806|1.0|
 |RBQE @ QF=10|(Dynamic)|9.2|
 |RBQE @ QF=20|(Dynamic)|9.3|
-|RBQE @ QF=30|(Dynamic)||
+|RBQE @ QF=30|(Dynamic)|10.0|
 |RBQE @ QF=40|(Dynamic)||
 |RBQE @ QF=50|(Dynamic)||
 

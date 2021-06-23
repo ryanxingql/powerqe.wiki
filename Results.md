@@ -53,8 +53,23 @@ DIV2K, 0801-0900.png
 |QP=42|29.717|0.904|0.240|12.612|3.526|4.428|4.325|5.476|
 |QP=42 @ AR-CNN|30.139|0.910|0.239|12.530|3.618|4.547|4.504|5.427|
 |QP=42 @ DCAD|30.263|0.912|0.239|12.758|3.618|4.545|4.528|5.452|
+|QP=42 @ DnCNN|
 |QP=42 @ MWGAN|28.406|0.875|0.178|12.834|3.607|3.812|4.033|6.365|
 |QP=42 @ ESRGAN|28.493|0.797|0.155|11.783|2.789|3.450|2.939|6.039|
+|QP=42 @ CDBNet|
+|QP=42 @ RBQE|
+|QP=37|
+|QP=37 @ CDBNet|
+|QP=37 @ RBQE|
+|QP=32|
+|QP=32 @ CDBNet|
+|QP=32 @ RBQE|
+|QP=27|
+|QP=27 @ CDBNet|
+|QP=27 @ RBQE|
+|QP=22|
+|QP=22 @ CDBNet|
+|QP=22 @ RBQE|
 
 ## Efficiency
 
@@ -71,6 +86,11 @@ DIV2K, 0801-0900.png
 |RBQE @ QF=30|(Dynamic)|10.0|
 |RBQE @ QF=40|(Dynamic)|8.8|
 |RBQE @ QF=50|(Dynamic)|7.7|
+|RBQE @ QP=42|(Dynamic)|
+|RBQE @ QP=37|(Dynamic)|
+|RBQE @ QP=32|(Dynamic)|
+|RBQE @ QP=27|(Dynamic)|
+|RBQE @ QP=22|(Dynamic)|
 
 |RBQE exit|0|1|2|3|4|
 |-:|:-:|:-:|:-:|:-:|:-:|

@@ -24,7 +24,7 @@ Set `max_num=-1` and `start=0`.
 
 If you set `if_75: True` in `train` &#8594; `niter`, the training will last util the ratio of the best iteration index to the number of done iterations is no bigger than `0.75`.
 
-It is valid only when all the designed iterations are finished.
+It is valid only when all designated iterations are finished.
 
 #### multi-stage training
 

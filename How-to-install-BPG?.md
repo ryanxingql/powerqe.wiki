@@ -1,6 +1,6 @@
 Please refer to [BPG official website](https://bellard.org/bpg/) and [BPG specification](https://bellard.org/bpg/bpg_spec.txt) for official instructions.
 
-My solution:
+## My Installation
 
 ```bash
 # install yasm
@@ -18,4 +18,14 @@ cd <any-path-you-like>
 wget https://bellard.org/bpg/libbpg-0.9.8.tar.gz
 tar -zxvf libbpg-0.9.8.tar.gz && cd libbpg-0.9.8/
 make && sudo make install
+```
+
+## Bug fixed: `recipe for target bpgenc failed`
+
+Remove `libnuma-dev` before installing libbpg, and re-install it after installing libbpg.
+
+```bash
+sudo apt remove libnuma-dev
+make && sudo make install
+sudo apt install libnuma-dev
 ```

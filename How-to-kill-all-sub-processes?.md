@@ -1,0 +1,3 @@
+```bash
+pkill -f pqe
+```

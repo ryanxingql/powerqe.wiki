@@ -84,12 +84,6 @@ When you re-start the training and the `load_state/if_load` is set to be `True`,
 
 If you want to obtain enhanced images without evaluation, you can simply set `crit` in YML as `~` (None).
 
-## 3. Command
-
-### 3.1. Delete all archived folders with the same case
-
-`-del True`
-
 ## 4. Details of Algorithms
 
 ### 4.1. DnCNN

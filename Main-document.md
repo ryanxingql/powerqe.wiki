@@ -6,11 +6,13 @@
 
 ## 1. Data-set
 
-DIV2K data-set. For some approaches, 32 GB memory is needed for test. You may choose to down-sample this data-set if you are limited in GPU memory.
+Support all PNG image data-sets, e.g., DIV2K and Flickr2K.
 
-## 2. YML
+You may down-sample the images if the GPU memory is limited.
 
-All `# !!!` terms are important.
+## 2. YAML
+
+Please pay attention to all `# FIXME` items.
 
 ### 2.1. Data-set
 
@@ -28,7 +30,9 @@ It is valid only when all designated iterations are finished.
 
 #### multi-stage training
 
-Each stage is independent of other stages. Thus, the loss functions, optimizers and schedulers should be assigned for each stage, respectively. Note that the network is the same for all stages.
+Each stage is independent of other stages. Thus, the loss functions, optimizers and schedulers should be assigned for each stage, respectively.
+
+Note that the network is the same for all stages.
 
 ```yml
 train:
@@ -46,7 +50,9 @@ train:
 
 #### multi-optimizer
 
-You can assign different optimizers for different loss functions. For example, at the second stage of training GANs, the generator and the discriminator possess their own optimizers. We say we have two groups of losses named `dis` and `gen`.
+You can assign different optimizers for different loss functions.
+
+For example, at the second stage of training GANs, the generator and the discriminator possess their own optimizers. We say we have two groups of losses named `dis` and `gen`.
 
 ```yml
 train:
@@ -62,41 +68,35 @@ train:
         ...
 ```
 
-Note that in default, all optimizers possesses all parameters. If you want each optimizer to possess different parameters, edit your own algorithm, especially `create_optimizer` function. Check ESRGAN algorithm in this repo for a template.
+Note that in default, all optimizers possess all parameters. If you want each optimizer to possess different parameters, edit your own algorithm, especially `create_optimizer` function. Check ESRGAN algorithm in this repo for an example.
 
 #### multi-processing
 
-- `nworker_pg` is recommended to be equal to `bs_pg`.
-- In general, `real_bs_pg` should be equal to `bs_pg`.
+`nworker_pg` is recommended to be equal to `bs_pg`.
 
 #### multi-BP then step once
+
+In general, `real_bs_pg` should be equal to `bs_pg`.
 
 If you want to use one GPU to act as N GPUs, just edit the `real_bs_pg` to be N * `bs_pg`.
 
 #### resume training
 
-- If you want to resume training, edit `load_state/if_load` in YML to be `True`.
-- If you want to enlarge the iteration number and continue training (maybe the model is not converged according to Tensorboard), just simply edit the new `niter` and resume training.
+You can stop training at any time.
+
+When you re-start the training and the `load_state/if_load` is set to be `True`, the training programme will automatically find and re-load the `load_state/opts/ckp_load_path`, e.g., `exp/<exp_name>/ckp_last.pt` in default.
 
 #### test without evaluation
 
 If you want to obtain enhanced images without evaluation, you can simply set `crit` in YML as `~` (None).
 
-#### others
-
-If you want to make some notes, edit `note` in YML.
-
 ## 3. Command
 
-### 3.1. Delete all archived folders
+### 3.1. Delete all archived folders with the same case
 
 `-del True`
 
-### 3.2. Make note at command
-
-`-note blabla`
-
-## 4. Approach
+## 4. Details of Algorithms
 
 ### 4.1. DnCNN
 
@@ -117,10 +117,6 @@ In network `forward` function, `idx_out` indicates the index of exit.
 - `0, 1, 2, 3, 4`: assign exit.
 
 For validation in training, we assign exit according to the QP/QF.
-
-#### OOM
-
-If you load a ckp to resume training, you may set `if_test_baseline` to be `False`. Otherwise, you may see OOM.
 
 #### IQAM
 

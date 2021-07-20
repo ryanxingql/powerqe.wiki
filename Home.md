@@ -22,12 +22,6 @@ Set `max_num=-1` and `start=0`.
 
 ### 2.2. Algorithm
 
-#### automatically keep training
-
-If you set `if_75: True` in `train` &#8594; `niter`, the training will last util the ratio of the best iteration index to the number of done iterations is no bigger than `0.75`.
-
-It is valid only when all designated iterations are finished.
-
 #### multi-stage training
 
 Each stage is independent of other stages. Thus, the loss functions, optimizers and schedulers should be assigned for each stage, respectively.

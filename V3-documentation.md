@@ -1,4 +1,4 @@
-# Configs
+# Configuration
 
 - bs: batch size
 - ps: patch size

@@ -69,7 +69,7 @@ python ./tools/data/prepare_dataset.py \
 -n 16
 ```
 
-For the config file with LMDB loading, see `./configs/arcnn/arcnn_c64c32c16k9k7k1k5_div2k_lmdb_ps128_bs32_1000k_g1.py`.
+For the config file with LMDB loading, see `./configs/arcnn_lmdb.py`.
 
 # Use pre-commit hook before code submission
 
